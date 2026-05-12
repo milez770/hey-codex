@@ -35,10 +35,10 @@ It's a thin bridge: Claude relays Codex's answer verbatim and does **not** act o
 This repo *is* the skill, so the simplest install is to clone it straight into your Claude Code skills directory:
 
 ```bash
-git clone https://github.com/OWNER/hey-codex ~/.claude/skills/hey-codex
+git clone https://github.com/milez770/hey-codex ~/.claude/skills/hey-codex
 ```
 
-(Replace `OWNER` with the GitHub owner. If `~/.claude/skills/` didn't exist before, restart Claude Code so it picks up the new directory.)
+(If `~/.claude/skills/` didn't exist before, restart Claude Code so it picks up the new directory.)
 
 Or, if you keep the repo somewhere else, run the installer (copies `SKILL.md` + `scripts/` into `~/.claude/skills/hey-codex/`):
 
