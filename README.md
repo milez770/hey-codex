@@ -22,6 +22,12 @@ It's a thin bridge: Claude relays Codex's answer verbatim and does **not** act o
 
 > Inspired by [`openai/codex-plugin-cc`](https://github.com/openai/codex-plugin-cc) — but where that's about code review and task delegation, this is one thing: *"hey Codex, about this conversation…"*
 
+### Example
+
+`/hey-codex` relays Codex's reply verbatim, then you can keep talking to Claude about it:
+
+![hey-codex in a Claude Code session: asking Codex what it thinks, getting its take verbatim, then discussing it with Claude](assets/example.png)
+
 ---
 
 ## Requirements
